@@ -1,4 +1,4 @@
-:root{--primary:#183d35;--secondary:#f5f0e6;--accent:#d9a441;--cta:#a83e26;--ink:#20352e}*{box-sizing:border-box}
+:root{--primary:#e93fcc;--secondary:#f5f0e6;--accent:#d9a441;--cta:#a83e26;--ink:#20352e}*{box-sizing:border-box}
 body{margin:0;background:var(--secondary);color:var(--ink);font:1em/1.65 "DM Sans",Arial,sans-serif}
 h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2}
 h1{font-size:2.4em;margin:.25em 0}
