@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Music for Everyone, a fictional music education nonprofit project.">
+        <title>Bears for Babies | Volunteer</title>
+        <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="js/script.js" defer=""></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-header">
+            <a class="brand" href="index.html">❤ Bears for Babies ❤</a>
+            <button id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="volunteer.html" aria-current="page">Volunteer</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="intro">
+                <div><p class="eyebrow">Bears for Babies / Volunteer</p>
+                    <h1>Share your time and love</h1>
+                    <p>Help a struggling family give their children a better childhood.</p>
+                </div>
+                <figure>
+                    <img src="images/babybear.jpg" alt="Picture of a sleeping baby holding a teddy bear.">
+                    <figcaption>Stuffed animals can give small children peace of mind. Babies need to be shown love too.</figcaption>
+                </figure>
+            </section>
+            <section class="panel">
+                <h2>Volunteer interest form</h2>
+                <form id="volunteer-form">
+                    <fieldset>
+                        <legend>Contact information</legend>
+                        <label for="first">First name</label>
+                        <input id="first" name="first" type="text" required="">
+                        <label for="last">Last name</label>
+                        <input id="last" name="last" type="text" required="">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required="">
+                        <label for="phone">Phone</label>
+                        <input id="phone" name="phone" type="tel">
+                        <label for="city">City</label>
+                        <input id="city" name="city" type="text"></fieldset>
+                        <fieldset>
+                            <legend>Volunteer interests</legend>
+                            <label for="instrument">Why you want to volunteer</label>
+                            <input id="instrument" name="instrument" type="text" required="">
+                            <label for="experience">Years of experience</label>
+                            <input id="experience" name="experience" type="number" min="0">
+                            <label for="date">Available dates</label>
+                            <input id="date" name="date" type="date">
+                            <label for="hours">How long can you work?</label>
+                            <input id="hours" name="hours" type="number" min="1" max="40">
+                            <label for="role">Preferred volunteer role</label>
+                            <input id="role" name="role" type="text">
+                        </fieldset>
+                        <button class="button" type="submit">Submit interest</button>
+                        <p id="form-status" role="status"></p>
+                    </form>
+                </section>
+            </main>
+        <footer>
+            <p>Bears for Babies· student project</p>
+            <nav aria-label="Social media platforms">
+                <a href="https://www.instagram.com/"><img src="images/instagramsmall.jpg" alt="regular instagram logo"></a>
+                <a href="https://www.facebook.com/"><img src="images/facebooksmall.jpg" alt="blue and white facebook logo"></a>
+                <a href="https://www.youtube.com/"><img src="images/youtubesmall.webp" alt="red with white arrow youtube logo"></a>
+            </nav>
+        </footer>
+    </body>
+</html>
